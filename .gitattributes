@@ -1,0 +1,3 @@
+*.java linguist-detectable=true linguist-language=Java
+*.go linguist-detectable=false
+ml/models/*.joblib linguist-generated=true
